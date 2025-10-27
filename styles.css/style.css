@@ -1,0 +1,7 @@
+.carrossel1 {
+    width: 20rem;
+}
+button:hover {
+   transition: 1s;
+   transform: rotate(720deg);
+}
